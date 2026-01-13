@@ -15,3 +15,13 @@ The `utils` directory contains scripts to prepare the working environment:
   automatically installed via `pip`.
 
 - `sequence.sh`: script used to load and initialize the Python environment.
+
+After installing the required packages and loading the necessary settings,
+the `launcher.sh` file must be configured with the required static input data.
+
+The `launcher.sh` script manages the execution of the workflows used to
+generate climatologies for the 16 Mediterranean sub-basins, as shown in
+the following figure.
+
+<img width="679" height="334" alt="Screen Shot 2026-01-13 at 18 14 11" src="https://github.com/user-attachments/assets/f0d1bac7-dbae-4b23-a295-129b8ea1886a" />
+ 
