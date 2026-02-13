@@ -24,4 +24,6 @@ generate climatologies for the 16 Mediterranean sub-basins, as shown in
 the following figure. Since the request of data could take long time, a yearly-month request is performed.
 
 <img width="679" height="334" alt="Screen Shot 2026-01-13 at 18 14 11" src="https://github.com/user-attachments/assets/f0d1bac7-dbae-4b23-a295-129b8ea1886a" />
+
+details at: https://docs.google.com/presentation/d/1sG0eqWFGxmVoAX3iyQ9XM9xfU68O35zzD1a3cw0XOH0/edit?slide=id.g3afa123eb3a_0_81#slide=id.g3afa123eb3a_0_81
  
